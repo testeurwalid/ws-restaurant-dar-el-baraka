@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="WebStudio SiteGen 8.2.0"><title>Restaurant Dar El Baraka — restaurant à Temara</title><meta name="description" content="Des plats préparés avec soin, un accueil sincère, et une cuisine qui raconte quelque chose."><meta property="og:title" content="Restaurant Dar El Baraka — restaurant à Temara"><meta property="og:description" content="Des plats préparés avec soin, un accueil sincère, et une cuisine qui raconte quelque chose."><meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/AHVAweru0okzb1X-kl1p5DkhGXqCJUAW84t9WY0rIr8RXs70geOEKBnpblJr2P3ohCXet95fpMPexmw0leW6_5jmL2AKkHvVK0_1Sn0GrIhqk10ymqwDfLYT8dfNRny6uWjLMLCZ48c=w1200-h800-p-k-no"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap");</style><style>:root{--bg:#050607;--fg:#F7F3EE;--mut:rgba(247,243,238,.62);--line:rgba(247,243,238,.12);--acc:#007AE0;--acc2:#D3101C;--card:rgba(0,122,224,0.09);--fh:'Cormorant Garamond', ui-serif, Georgia, serif;--fb:'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;--r:22px;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 0% 0%, rgba(34,197,94,.10), transparent 55%),radial-gradient(900px 520px at 100% 10%, rgba(245,158,11,.12), transparent 60%),var(--bg);color:var(--fg);font-family:var(--fb);-webkit-font-smoothing:antialiased}
+a{color:inherit}::selection{background:var(--acc);color:#111}
+
+header{position:fixed;inset:0 0 auto 0;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 6vw;z-index:60;transition:all .25s}
+header.sc{background:rgba(5,5,6,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--fh);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;font-size:18px}
+.burger{display:none;gap:6px;flex-direction:column;background:transparent;border:0;padding:8px;cursor:pointer}
+.burger span{width:22px;height:2px;background:var(--fg);border-radius:2px;opacity:.85}
+.nav{display:flex;align-items:center;gap:10px}
+.nav a{text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);padding:10px 10px;border-radius:999px;transition:all .2s}
+.nav a:hover{color:var(--fg);background:rgba(255,255,255,.06)}
+.nav .navcta{background:var(--acc);color:#0b0b0b;font-weight:950;border:0}
+
+main{position:relative}
+.hero{min-height:100vh;display:grid;align-items:end;position:relative;overflow:hidden}
+.hbg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.05) contrast(1.06);transform:scale(1.03)}
+.hov{position:absolute;inset:0;background:linear-gradient(180deg, rgba(5,5,6,.15) 0%, rgba(5,5,6,.92) 72%),radial-gradient(900px 520px at 15% 15%, rgba(255,255,255,.08), transparent 60%)}
+.hinner{position:relative;z-index:2;padding:128px 6vw 66px;max-width:1240px;display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:end}
+.k{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--mut)}
+.h1{font-family:var(--fh);font-size:clamp(48px,6vw,92px);line-height:.94;margin:14px 0 10px}
+.sub{color:var(--mut);line-height:1.85;max-width:62ch}
+.punch{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);padding:12px 16px;border-radius:999px;font-weight:800;letter-spacing:.06em;font-size:12px;cursor:pointer;text-decoration:none;transition:all .2s}
+.btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.08)}
+.btn.acc{background:var(--acc);border-color:transparent;color:#0b0b0b}
+
+.side{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:22px;padding:16px;backdrop-filter:blur(14px)}
+.side h3{margin:0 0 10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.side .mini{display:grid;gap:10px}
+.mini .row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border-top:1px dashed rgba(255,255,255,.16);padding-top:10px}
+.mini .row:first-child{border-top:0;padding-top:0}
+.mini b{font-size:13px}
+.mini span{color:var(--mut);font-size:12px;line-height:1.6;display:block;margin-top:3px}
+.mini em{font-style:normal;color:var(--acc2);font-weight:900;white-space:nowrap}
+
+section{padding:76px 6vw;border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+.h2{font-family:var(--fh);font-size:clamp(28px,3vw,54px);margin:0 0 10px}
+.p{color:var(--mut);line-height:1.85;max-width:74ch}
+
+.split{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:18px}
+.panel{grid-column:span 7;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:16px}
+.panel b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.panel p{margin:10px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
+.methods{grid-column:span 5;display:grid;gap:10px}
+.method{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:14px}
+.method b{display:block}
+.method span{display:block;color:var(--mut);font-size:12px;line-height:1.7;margin-top:6px}
+
+.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:18px}
+.card{grid-column:span 4;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:16px}
+.card b{display:block;font-size:14px}
+.card p{margin:8px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--mut);font-size:12px}
+
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:18px}
+.gal a{grid-column:span 4;border-radius:22px;overflow:hidden;border:1px solid var(--line);cursor:pointer;position:relative}
+.gal img{width:100%;height:260px;object-fit:cover;display:block;filter:saturate(1.03) contrast(1.03)}
+.gal em{position:absolute;bottom:12px;left:12px;background:rgba(5,5,6,.62);border:1px solid rgba(255,255,255,.18);color:var(--fg);font-size:11px;padding:6px 10px;border-radius:999px}
+
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;margin-top:18px}
+.box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:16px}
+.box a{color:var(--acc);text-decoration:none;font-weight:900}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:24px;z-index:200}
+#lb.on{display:flex}
+#lb img{max-width:min(980px,92vw);max-height:86vh;border-radius:18px;border:1px solid var(--line)}
+#lb button{position:absolute;top:18px;right:18px;background:rgba(255,255,255,.08);border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:10px 12px;cursor:pointer}
+
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.t{border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
+.t blockquote{margin:0;line-height:1.8;color:var(--fg);font-size:13px}
+.t figcaption{margin-top:10px;color:var(--mut);font-size:12px}
+.t figcaption b{display:block;color:var(--fg)}
+.t figcaption span{display:block;margin-top:2px}
+
+.faqs{display:grid;gap:10px;margin-top:18px}
+.faq{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(255,255,255,.03)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;background:transparent;border:0;color:var(--fg);padding:14px 16px;cursor:pointer;font-weight:900;letter-spacing:.06em}
+.faq-q i{font-style:normal;color:var(--mut)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.faq-a>div{padding:0 16px 16px;color:var(--mut);line-height:1.8;font-size:13px}
+.faq.open .faq-q i{color:var(--acc)}
+
+@media (max-width: 980px){
+  .hinner{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .card{grid-column:span 6}
+  .gal a{grid-column:span 6}
+  .tgrid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .panel{grid-column:span 12}
+  .methods{grid-column:span 12;grid-template-columns:1fr 1fr}
+}
+@media (max-width: 720px){
+  .burger{display:flex}
+  .nav{position:fixed;inset:70px 12px auto 12px;display:none;flex-direction:column;align-items:stretch;background:rgba(5,6,10,.88);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:12px}
+  .nav.open{display:flex}
+  .card{grid-column:span 12}
+  .gal a{grid-column:span 12}
+  .methods{grid-template-columns:1fr}
+}
+
+[data-reveal]{opacity:1;transform:none}
+.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+.js [data-reveal].in{opacity:1;transform:none}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Restaurant Dar El Baraka", "address": {"@type": "PostalAddress", "streetAddress": "W4F4+9XH, Témara", "addressLocality": "Temara", "addressCountry": "MA"}, "telephone": "+212638815268", "url": "https://www.instagram.com/restaurantdarelbaraka/"}</script></head><body id="top"><header><a class="logo" href="#top"><span style="display:flex;align-items:center;gap:10px"><img src="https://static.cdninstagram.com/rsrc.php/v4/yI/r/VsNE-OHk_8a.png" alt="Restaurant Dar El Baraka" loading="lazy" decoding="async" referrerpolicy="no-referrer" style="height:22px;width:auto;max-width:120px;object-fit:contain;border-radius:6px" onerror="try{this.remove()}catch(e){}"><span>Restaurant Dar El Baraka</span></span></a><button class="burger" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button><nav class="nav" data-nav><a href="#menu">Notre carte</a><a href="#specialites">Les signatures</a><a href="#avis">Ce qu&#x27;ils disent</a><a href="#galerie">Photos</a><a href="#contact">Réserver</a><a href="#faq">FAQ</a><a class="navcta" href="#contact">Contact</a></nav></header><main><section class="hero"><div class="hbg" style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/AHVAweru0okzb1X-kl1p5DkhGXqCJUAW84t9WY0rIr8RXs70geOEKBnpblJr2P3ohCXet95fpMPexmw0leW6_5jmL2AKkHvVK0_1Sn0GrIhqk10ymqwDfLYT8dfNRny6uWjLMLCZ48c=w1200-h800-p-k-no');" data-bg="https://lh3.googleusercontent.com/gps-cs-s/AHVAweru0okzb1X-kl1p5DkhGXqCJUAW84t9WY0rIr8RXs70geOEKBnpblJr2P3ohCXet95fpMPexmw0leW6_5jmL2AKkHvVK0_1Sn0GrIhqk10ymqwDfLYT8dfNRny6uWjLMLCZ48c=w1200-h800-p-k-no|https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E"></div><div class="hov"></div><div class="hinner"><div><div class="k">restaurant · Temara</div><h1 class="h1" data-reveal>Le restaurant de Temara qu&#x27;on recommande</h1><p class="sub" data-reveal>Des plats préparés avec soin, un accueil sincère, et une cuisine qui raconte quelque chose.</p><div class="punch" data-reveal><a class="btn acc" href="#contact">Réserver</a><a class="btn" href="#menu">Menu</a><a class="btn" href="#experience">Photos</a></div></div><aside class="side" data-reveal><h3>Coups de coeur</h3><div class="mini"><div class="row" data-reveal><div><b>Tajine poulet citron</b><span>Olives, citron confit</span></div><em>78 MAD</em></div><div class="row" data-reveal><div><b>Tajine agneau pruneaux</b><span>Amandes, cannelle</span></div><em>92 MAD</em></div><div class="row" data-reveal><div><b>Couscous royal</b><span>Viande + légumes du marché</span></div><em>95 MAD</em></div><div class="row" data-reveal><div><b>Pastilla</b><span>Poulet, amandes, sucre</span></div><em>86 MAD</em></div></div></aside></div></section><section id="specialites"><div class="wrap"><h2 class="h2">Signature</h2><p class="p">Une sélection courte, propre, et un goût qui tient.</p><div class="split"><div class="panel" data-reveal><b>Notre approche</b><p>Service rapide, détails propres, et une expérience simple du premier message jusqu'au retrait / à la table.</p></div><div class="methods"><div class="method" data-reveal><b>Produits</b><span>Frais, selon arrivage.</span></div><div class="method" data-reveal><b>Cuisson</b><span>Soignée, goût franc.</span></div><div class="method" data-reveal><b>Réservation</b><span>WhatsApp pour confirmer.</span></div><div class="method" data-reveal><b>Groupes</b><span>Sur demande / privatisation.</span></div></div></div><div class="cards"><article class="card" data-reveal><b>Cuisine maison</b><p>Carte courte, produits frais.</p><div class="m"><span class="pill">Saison</span><span class="pill">Temara</span></div></article><article class="card" data-reveal><b>Specialites</b><p>Plats signatures, recettes travaillees.</p><div class="m"><span class="pill">Maison</span><span class="pill">Temara</span></div></article><article class="card" data-reveal><b>Menu du jour</b><p>Selon arrivage, service rapide.</p><div class="m"><span class="pill">Midi</span><span class="pill">Temara</span></div></article></div></div></section><section id="menu"><div class="wrap"><h2 class="h2">Menu</h2><p class="p">Exemples (prix indicatifs). Le menu du jour change selon la vitrine et l'arrivage.</p><div class="cards"><article class="card" data-reveal><b>Tajine poulet citron</b><p>Olives, citron confit</p><div style="margin-top:10px"><span class="pill">78 MAD</span></div></article><article class="card" data-reveal><b>Tajine agneau pruneaux</b><p>Amandes, cannelle</p><div style="margin-top:10px"><span class="pill">92 MAD</span></div></article><article class="card" data-reveal><b>Couscous royal</b><p>Viande + légumes du marché</p><div style="margin-top:10px"><span class="pill">95 MAD</span></div></article><article class="card" data-reveal><b>Pastilla</b><p>Poulet, amandes, sucre</p><div style="margin-top:10px"><span class="pill">86 MAD</span></div></article><article class="card" data-reveal><b>Pastilla au lait</b><p>Amande, fleur d&#x27;oranger</p><div style="margin-top:10px"><span class="pill">34 MAD</span></div></article><article class="card" data-reveal><b>Chebakia</b><p>Miel, sésame</p><div style="margin-top:10px"><span class="pill">26 MAD</span></div></article></div></div></section><section id="experience"><div class="wrap"><h2 class="h2">Ambiance</h2><p class="p">Photos, matières, vibe. Cliquez pour agrandir.</p><div class="gal"><a data-lb="https://scontent.cdninstagram.com/v/t51.82787-19/649203327_18067367003656675_5076104848837005179_n.jpg?stp=dst-jpg_s100x100_tt6&amp;_nc_cat=105&amp;ccb=7-5&amp;_nc_sid=bf7eb4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&amp;_nc_ohc=GLVvc4YKBccQ7kNvwGCt_Vn&amp;_nc_oc=AdpATCwYlIUWIxaf8AJPgnDRNMNslo8wFEaHCf46nnFrrtW0tWMdiI5Q0h3-FYx6UNw&amp;_nc_zt=24&amp;_nc_ht=scontent.cdninstagram.com&amp;_nc_gid=BZuvl8_I7NWALAAGm-Lr3w&amp;_nc_ss=7a30f&amp;oh=00_AfwmZamR2c96saooFCMIlWvFXLJCtf" href="javascript:void(0)" aria-label="Photo 1" data-reveal><img src="https://scontent.cdninstagram.com/v/t51.82787-19/649203327_18067367003656675_5076104848837005179_n.jpg?stp=dst-jpg_s100x100_tt6&amp;_nc_cat=105&amp;ccb=7-5&amp;_nc_sid=bf7eb4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&amp;_nc_ohc=GLVvc4YKBccQ7kNvwGCt_Vn&amp;_nc_oc=AdpATCwYlIUWIxaf8AJPgnDRNMNslo8wFEaHCf46nnFrrtW0tWMdiI5Q0h3-FYx6UNw&amp;_nc_zt=24&amp;_nc_ht=scontent.cdninstagram.com&amp;_nc_gid=BZuvl8_I7NWALAAGm-Lr3w&amp;_nc_ss=7a30f&amp;oh=00_AfwmZamR2c96saooFCMIlWvFXLJCtf" alt="Restaurant Dar El Baraka photo 1" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAweru0okzb1X-kl1p5DkhGXqCJUAW84t9WY0rIr8RXs70geOEKBnpblJr2P3ohCXet95fpMPexmw0leW6_5jmL2AKkHvVK0_1Sn0GrIhqk10ymqwDfLYT8dfNRny6uWjLMLCZ48c=w1200-h800-k-no" href="javascript:void(0)" aria-label="Photo 2" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweru0okzb1X-kl1p5DkhGXqCJUAW84t9WY0rIr8RXs70geOEKBnpblJr2P3ohCXet95fpMPexmw0leW6_5jmL2AKkHvVK0_1Sn0GrIhqk10ymqwDfLYT8dfNRny6uWjLMLCZ48c=w1200-h800-k-no" alt="Restaurant Dar El Baraka photo 2" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepOBtJtQzcbG8LDdVaG0wI-pRQWLSPFP0_YOAs9jtBXHshvx7sWoYlNqIAfIA28SoIMdnk_uHjM_BBlY2Erv3_KfLCV5fDaruwEnxeOt25Vhynzn9OD4PQ7FNZnv74AYssQgNv-=w1200-h800-p-k-no" href="javascript:void(0)" aria-label="Photo 3" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepOBtJtQzcbG8LDdVaG0wI-pRQWLSPFP0_YOAs9jtBXHshvx7sWoYlNqIAfIA28SoIMdnk_uHjM_BBlY2Erv3_KfLCV5fDaruwEnxeOt25Vhynzn9OD4PQ7FNZnv74AYssQgNv-=w1200-h800-p-k-no" alt="Restaurant Dar El Baraka photo 3" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepOBtJtQzcbG8LDdVaG0wI-pRQWLSPFP0_YOAs9jtBXHshvx7sWoYlNqIAfIA28SoIMdnk_uHjM_BBlY2Erv3_KfLCV5fDaruwEnxeOt25Vhynzn9OD4PQ7FNZnv74AYssQgNv-=w1200-h800-k-no" href="javascript:void(0)" aria-label="Photo 4" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepOBtJtQzcbG8LDdVaG0wI-pRQWLSPFP0_YOAs9jtBXHshvx7sWoYlNqIAfIA28SoIMdnk_uHjM_BBlY2Erv3_KfLCV5fDaruwEnxeOt25Vhynzn9OD4PQ7FNZnv74AYssQgNv-=w1200-h800-k-no" alt="Restaurant Dar El Baraka photo 4" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoSFkcYEkm2jZGWD5TG4aL9CnM8xt8SKJKQhjYs0vnDx3LLmKC_gUmDR5LEFRgpHH6P0Z8KIEv3N4c5AAyIhIJ4Zivl7NNlBBsdPOPyS4H5ckqNtGS0xFLBcnMWt7QwaQ_J_h11nrM41FTI=w1200-h800-k-no" href="javascript:void(0)" aria-label="Photo 5" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoSFkcYEkm2jZGWD5TG4aL9CnM8xt8SKJKQhjYs0vnDx3LLmKC_gUmDR5LEFRgpHH6P0Z8KIEv3N4c5AAyIhIJ4Zivl7NNlBBsdPOPyS4H5ckqNtGS0xFLBcnMWt7QwaQ_J_h11nrM41FTI=w1200-h800-k-no" alt="Restaurant Dar El Baraka photo 5" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoxFhzhS0X2TfKYEMabVKHnhq4uFV0KwXeGBPbnTUBOuGxhsOdo-leWmBWyqZLTYxiF4PQ906mMa7rH8jJj-_wEZc0z4i3KJXKo7lrCrEBNCWpCD0khssVqSk7GoPiv7vTa2oLSCQ=w1200-h800-k-no" href="javascript:void(0)" aria-label="Photo 6" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoxFhzhS0X2TfKYEMabVKHnhq4uFV0KwXeGBPbnTUBOuGxhsOdo-leWmBWyqZLTYxiF4PQ906mMa7rH8jJj-_wEZc0z4i3KJXKo7lrCrEBNCWpCD0khssVqSk7GoPiv7vTa2oLSCQ=w1200-h800-k-no" alt="Restaurant Dar El Baraka photo 6" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerVIJ_AZWEgZealADgMtfyWAmjiy7tz03id2y_myHGZkK88mc1TKIWc7Ns9gA2nA4wC78FN9nWRQ1sYZFXcgYtpLQJ_ECQnBTjOXSWDy-jHDqbxSWXPP_8iVxzacW_6Bbj_wgm6=w1200-h800-k-no" href="javascript:void(0)" aria-label="Photo 7" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerVIJ_AZWEgZealADgMtfyWAmjiy7tz03id2y_myHGZkK88mc1TKIWc7Ns9gA2nA4wC78FN9nWRQ1sYZFXcgYtpLQJ_ECQnBTjOXSWDy-jHDqbxSWXPP_8iVxzacW_6Bbj_wgm6=w1200-h800-k-no" alt="Restaurant Dar El Baraka photo 7" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/a-/ALV-UjXQKujK0nx5mIRAf7H81emNAiorEsmnxjLcmqpGXraqf_iAl-nL=w1200-h800-p-rp-mo-ba4-br100" href="javascript:void(0)" aria-label="Photo 8" data-reveal><img src="https://lh3.googleusercontent.com/a-/ALV-UjXQKujK0nx5mIRAf7H81emNAiorEsmnxjLcmqpGXraqf_iAl-nL=w1200-h800-p-rp-mo-ba4-br100" alt="Restaurant Dar El Baraka photo 8" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/a/ACg8ocL27mD5Mn8vmvZHw9YPAZMpIyvoZFtgJrEhcaNG2sad7ICutA=w1200-h800-p-rp-mo-br100" href="javascript:void(0)" aria-label="Photo 9" data-reveal><img src="https://lh3.googleusercontent.com/a/ACg8ocL27mD5Mn8vmvZHw9YPAZMpIyvoZFtgJrEhcaNG2sad7ICutA=w1200-h800-p-rp-mo-br100" alt="Restaurant Dar El Baraka photo 9" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/a-/ALV-UjWBTLlxabtwJUgIHxL6dCIqR3iHtW0XT2oCqg1N_W4pf0MRJA=w1200-h800-p-rp-mo-br100" href="javascript:void(0)" aria-label="Photo 10" data-reveal><img src="https://lh3.googleusercontent.com/a-/ALV-UjWBTLlxabtwJUgIHxL6dCIqR3iHtW0XT2oCqg1N_W4pf0MRJA=w1200-h800-p-rp-mo-br100" alt="Restaurant Dar El Baraka photo 10" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq2GdC9MpWhdMVa7rtNUskubWYcOixxbN9URI1mMRVRgxukviV8_nCuEHuYERvkazH78HTJbyaM5zyYYiuXt-vSJqO_RpGYFq2_QRb46LzhnRG2axMK0hIGwECfJJaKwnjbpQlhvbZfEPw=w1200-h800-p-k-no" href="javascript:void(0)" aria-label="Photo 11" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq2GdC9MpWhdMVa7rtNUskubWYcOixxbN9URI1mMRVRgxukviV8_nCuEHuYERvkazH78HTJbyaM5zyYYiuXt-vSJqO_RpGYFq2_QRb46LzhnRG2axMK0hIGwECfJJaKwnjbpQlhvbZfEPw=w1200-h800-p-k-no" alt="Restaurant Dar El Baraka photo 11" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a><a data-lb="https://lh3.googleusercontent.com/gps-cs-s/AHVAwereqXeZgU0pMRUJ4ndt1gq3iSK0CkT07HTxTejg45y6HctS6qgxdWhcRuo7vtquLi32J8Q4wck7Ll8G6Y3PIbgI-_5T4ZnDokuD3zJBt3JsXYPfq_ZQai0kHi5BAoKclMvMBWLb=w1200-h800-p-k-no" href="javascript:void(0)" aria-label="Photo 12" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwereqXeZgU0pMRUJ4ndt1gq3iSK0CkT07HTxTejg45y6HctS6qgxdWhcRuo7vtquLi32J8Q4wck7Ll8G6Y3PIbgI-_5T4ZnDokuD3zJBt3JsXYPfq_ZQai0kHi5BAoKclMvMBWLb=w1200-h800-p-k-no" alt="Restaurant Dar El Baraka photo 12" data-fb="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#4f14ad%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#6c1301%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#887395%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3ERestaurant%20Dar%20El%20Baraka%3C/text%3E%3C/svg%3E" onerror="(function(img){try{var raw=img.getAttribute('data-fb')||'';if(!raw)return;var list=raw.split('|');if(!list.length)return;var i=parseInt(img.getAttribute('data-fbi')||'0',10);while(i<list.length && (!list[i] || list[i]===img.getAttribute('src'))){i++;}if(i>=list.length)return;img.setAttribute('data-fbi',String(i+1));img.setAttribute('src',list[i]);}catch(e){}})(this)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><em>Voir</em></a></div></div></section><section id="avis"><div class="wrap"><h2 class="h2">Avis</h2><div class="tgrid"><figure class="t" data-reveal><blockquote>Une adresse qu&#x27;on garde pour soi. Service précis, ambiance chaude, et des saveurs nettes.</blockquote><figcaption><b>Anas B.</b><span>Temara</span></figcaption></figure><figure class="t" data-reveal><blockquote>Privatisation pour un anniversaire: organisation impeccable et menu sur-mesure.</blockquote><figcaption><b>Amina K.</b><span>Casablanca</span></figcaption></figure><figure class="t" data-reveal><blockquote>Le couscous du vendredi est devenu un rituel. Meilleure table de Temara.</blockquote><figcaption><b>Khadija S.</b><span>Temara</span></figcaption></figure></div></div></section><section id="faq"><div class="wrap"><h2 class="h2">FAQ</h2><p class="p">Réponses rapides aux questions fréquentes.</p><div class="faqs"><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Faut-il réserver ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Oui, surtout le soir et le week-end. Réservation en ligne ou par téléphone.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Options végétariennes ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Oui. Nous adaptons plusieurs plats selon la saison et vos préférences.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Privatisation ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Oui, entreprises et familles. Dites-nous votre date et votre budget.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Livraison ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Selon la zone. Appelez-nous et on confirme délai et disponibilité.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Allergènes ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Dites-le au service, on vous guide sur les plats adaptés.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Paiement ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Espèces et carte selon disponibilité. Confirmation au téléphone.</div></div></div></div></div></section><section id="contact"><div class="wrap"><h2 class="h2">Contact</h2><div class="contact"><div class="box" data-reveal><b>Restaurant Dar El Baraka</b><div style="margin-top:8px;color:var(--mut);line-height:1.8">W4F4+9XH, Témara<br>Temara</div><a class="btn acc" href="https://wa.me/212638815268?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations." target="_blank" rel="noopener">WhatsApp</a></div><div class="box" data-reveal><div>📞 <a href="tel:+212638815268">+212638815268</a></div><div style="margin-top:10px">🗺 <a href="https://www.google.com/maps/place/Restaurant+Dar+El+Baraka/data=!4m7!3m6!1s0xda713bd9aa07d5d:0x5d773d4f7f1ef12f!8m2!3d33.923447!4d-6.8925024!16s%2Fg%2F11s0jxnj4k!19sChIJXX2gmr0Tpw0RL_Eef089d10" target="_blank" rel="noopener">Google Maps</a></div><div style="margin-top:10px">Réponse rapide (WhatsApp).</div></div></div></div></section></main><footer style="padding:34px 6vw;color:var(--mut);border-top:1px solid var(--line)"><div class="wrap">© 2026 Restaurant Dar El Baraka</div></footer><div id="lb" aria-hidden="true"><button type="button" aria-label="Fermer">Fermer</button><img alt="Agrandissement"></div><script>
+(function(){
+  try{
+    // Only enable JS-scoped animations if this script runs correctly.
+    // If anything throws later, we remove the class so the page stays readable.
+    document.documentElement.classList.add('js');
+
+    const q = (s,el=document)=>el.querySelector(s);
+    const qa = (s,el=document)=>Array.from(el.querySelectorAll(s));
+
+    // Mobile nav
+    const burger = q('[data-burger]');
+    const nav = q('[data-nav]');
+    if(burger && nav){
+      burger.addEventListener('click', ()=>{
+        nav.classList.toggle('open');
+        burger.setAttribute('aria-expanded', nav.classList.contains('open') ? 'true':'false');
+      });
+      qa('a[href^="#"]', nav).forEach(a=>a.addEventListener('click', ()=>{
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }));
+    }
+
+    // Reveal on scroll (safe fallback if IntersectionObserver isn't available)
+    const reveals = qa('[data-reveal]');
+    if(reveals.length){
+      if('IntersectionObserver' in window){
+        const io = new IntersectionObserver((entries)=>{
+          entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+        }, {threshold: 0.12});
+        reveals.forEach(el=>io.observe(el));
+      }else{
+        reveals.forEach(el=>el.classList.add('in'));
+      }
+    }
+
+    // Accordions
+    qa('[data-acc]').forEach(acc=>{
+      acc.addEventListener('click', ()=>{
+        const item = acc.closest('[data-acc-item]');
+        const opened = item.classList.toggle('open');
+        const panel = q('[data-acc-panel]', item);
+        if(panel){ panel.style.maxHeight = opened ? panel.scrollHeight+'px' : '0px'; }
+      });
+    });
+
+    // Tabs
+    qa('[data-tabs]').forEach(root=>{
+      const btns = qa('[data-tab]', root);
+      const panes = qa('[data-pane]', root);
+      const activate = (id)=>{
+        btns.forEach(b=>b.classList.toggle('on', b.getAttribute('data-tab')===id));
+        panes.forEach(p=>p.classList.toggle('on', p.getAttribute('data-pane')===id));
+      };
+      btns.forEach(b=>b.addEventListener('click', ()=>activate(b.getAttribute('data-tab'))));
+      if(btns[0]) activate(btns[0].getAttribute('data-tab'));
+    });
+
+    // Lightbox
+    const lb = q('#lb');
+    const lbImg = q('#lb img');
+    const lbClose = q('#lb button');
+    if(lb && lbImg){
+      qa('[data-lb]').forEach(el=>{
+        el.addEventListener('click', ()=>{
+          const im = el.querySelector('img');
+          const src = (im && (im.currentSrc || im.src)) || el.getAttribute('data-lb');
+          if(!src) return;
+          lbImg.src = src;
+          lb.classList.add('on');
+        });
+      });
+      const close = ()=>{ lb.classList.remove('on'); lbImg.src=''; };
+      if(lbClose) lbClose.addEventListener('click', close);
+      lb.addEventListener('click', (e)=>{ if(e.target===lb) close(); });
+      document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') close(); });
+    }
+
+    // Image fallback (when a remote image is blocked/expired)
+    // Supports multiple fallbacks via: data-fb="url1|url2"
+    qa('img[data-fb]').forEach(img=>{
+      const raw = (img.getAttribute('data-fb')||'').trim();
+      if(!raw) return;
+      const list = raw.split('|').map(s=>s.trim()).filter(Boolean);
+      if(!list.length) return;
+      img.addEventListener('error', ()=>{
+        let i = parseInt(img.getAttribute('data-fbi')||'0', 10);
+        while(i < list.length && (!list[i] || list[i] === img.getAttribute('src'))){ i++; }
+        if(i >= list.length) return;
+        img.setAttribute('data-fbi', String(i+1));
+        img.src = list[i];
+      });
+    });
+
+    // Background image fallback (hero/media blocks)
+    // Usage: <div class="hbg" data-bg="url1|url2|..."></div>
+    // We probe URLs sequentially with an Image() to detect failures, then set backgroundImage.
+    qa('[data-bg]').forEach(el=>{
+      const raw = (el.getAttribute('data-bg')||'').trim();
+      if(!raw) return;
+      const list = raw.split('|').map(s=>s.trim()).filter(Boolean);
+      if(!list.length) return;
+      let idx = 0;
+      const setBg = (u)=>{
+        const safe = String(u||'').replace(/['"]/g, (m)=> m==="'" ? "%27" : "%22");
+        el.style.backgroundImage = "url('" + safe + "')";
+      };
+      // Paint something immediately; if it fails, the probe will replace it.
+      try{ if(!el.style.backgroundImage) setBg(list[0]); }catch(e){}
+      const probe = ()=>{
+        if(idx >= list.length) return;
+        const u = list[idx++];
+        if(!u) return probe();
+        const img = new Image();
+        img.onload = ()=>{ try{ setBg(u); }catch(e){} };
+        img.onerror = ()=>{ probe(); };
+        img.src = u;
+      };
+      probe();
+    });
+
+    // Header shadow on scroll
+    const header = q('header');
+    if(header){
+      const onScroll = ()=>header.classList.toggle('sc', window.scrollY>8);
+      window.addEventListener('scroll', onScroll, {passive:true});
+      onScroll();
+    }
+  }catch(e){
+    try{ document.documentElement.classList.remove('js'); }catch(_e){}
+  }
+})();
+</script></body></html>
